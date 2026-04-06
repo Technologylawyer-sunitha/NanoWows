@@ -210,10 +210,6 @@ The long-term vision is to build a **legal-financial intelligence layer for deci
 
 ---
 
-# 🏷️ Badges
-
----
-
 # 📁 Project Structure
 
 ```
