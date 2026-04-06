@@ -1,4 +1,4 @@
-🚀 NanoWows
+# 🚀 NanoWows
 
 **NanoWows** is a collection of lightweight, high-impact tools designed at the intersection of **law, finance, and technology**.
 
@@ -46,7 +46,7 @@ A simple, structured intake system for capturing client or founder information.
 
 ## 2. 🏢 Business Entity Finder
 
-Helps users identify the most suitable business structure.
+Helps users identify the most suitable business structure based on their goals, risk appetite, and jurisdiction. Currently focused on Indian entities, with planned expansion to global jurisdictions, including emerging structures such as DAOs and blockchain-native entities. Future versions will also provide tailored compliance requirements and regulatory insights.
 
 **Features:**
 
@@ -212,11 +212,6 @@ The long-term vision is to build a **legal-financial intelligence layer for deci
 
 # 🏷️ Badges
 
-![License](https://img.shields.io/badge/license-MIT-green)
-![Status](https://img.shields.io/badge/status-active-blue)
-![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
-![Version](https://img.shields.io/badge/version-v0.1-orange)
-
 ---
 
 # 📁 Project Structure
@@ -284,21 +279,13 @@ Or double-click the file.
 
 ### Dilution Simulator
 
-![Dilution Demo](assets/demo-gifs/dilution.gif)
-
 ### AI Governance Lite
-
-![AI Governance Demo](assets/demo-gifs/ai-governance.gif)
 
 ### Client Intake Lite
 
-![Intake Demo](assets/demo-gifs/intake.gif)
-
 ---
 
-
-
-# 🛠️ Tech Stack(The first phase)
+# 🛠️ Tech Stack
 
 * HTML
 * Tailwind CSS
@@ -313,3 +300,4 @@ This project is licensed under the MIT License.
 ---
 
 **Built with intent. Designed for impact.**
+
